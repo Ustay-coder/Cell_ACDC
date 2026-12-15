@@ -188,3 +188,10 @@ When you learn something during a task that would have saved time or prevented a
 - Update or delete an existing entry that is outdated or wrong; never keep two entries that contradict each other.
 - If an entry describes a whole subsystem and grows beyond a few lines, put the details in a doc next to the code (like `cellacdc/code_structure.md`) and link to it from here.
 - In your reply to the user, say briefly what you added or changed in this file.
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in @.mergegrade/ai-rules.md when you write or change Python in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
